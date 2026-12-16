@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&text=Madhav%20Banjade&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Full%20Stack%20Software%20Engineer&descAlignY=58" width="100%" alt="Madhav Banjade, Full Stack Software Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&text=Madhav%20Banjade&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Full%20Stack%20%2B%20AI%20Engineer&descAlignY=58" width="100%" alt="Madhav Banjade, Full Stack and AI Engineer" />
 
 ### Namaste 🙏 I build systems that scale.
 
-I'm a full stack developer from Kathmandu, Nepal. I build dashboards, auth systems and AI/RAG web apps.
+I'm a **Full Stack + AI Engineer** from Kathmandu, Nepal. I take products from idea to production: fast frontends, solid backends, and AI that does something useful, from RAG pipelines to chat over your own documents.
 
 - 💼 Currently at **HRN Group**
 - 🎓 BIT (Honours) student at Phoenix College of Management
@@ -31,6 +31,12 @@ I'm a full stack developer from Kathmandu, Nepal. I build dashboards, auth syste
 **AI**
 
 `RAG` `Embeddings` `Vector search (Qdrant)` `Re-ranking` `LLM integration`
+
+**AI coding tools**
+
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-191919?style=for-the-badge&logo=anthropic&logoColor=white)
+![Codex](https://img.shields.io/badge/OpenAI_Codex-412991?style=for-the-badge)
 
 ## 🚀 Featured projects
 
