@@ -1,13 +1,15 @@
+<div align="center">
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&text=Madhav%20Banjade&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Full%20Stack%20%2B%20AI%20Engineer&descAlignY=58" width="100%" alt="Madhav Banjade, Full Stack and AI Engineer" />
 
 ### Namaste 🙏 I build systems that scale.
 
 I am a **Full Stack and AI Engineer** based in Kathmandu, Nepal. My work spans the complete development lifecycle, from user interfaces and backend architecture to retrieval-augmented generation and LLM integration, with a focus on reliable, maintainable software.
 
-- 🎓 BIT (Honours) student at Phoenix College of Management
-- 🤖 Working with RAG pipelines, embeddings and LLM integration
-- 🏆 3rd place, intra-college hackathon (AI healthcare app)
-- 🤝 Open to freelance and full time work
+🎓 BIT (Honours) student at Phoenix College of Management<br>
+🤖 Working with RAG pipelines, embeddings and LLM integration<br>
+🏆 3rd place, intra-college hackathon (AI healthcare app)<br>
+🤝 Open to freelance and full time work
 
 ## 🛠️ Skills
 
@@ -51,3 +53,5 @@ I am a **Full Stack and AI Engineer** based in Kathmandu, Nepal. My work spans t
 [![Portfolio](https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://madhavbanjade.com.np)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/madhavbanjade/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:madhavbnzd57@gmail.com)
+
+</div>
