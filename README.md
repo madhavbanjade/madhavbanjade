@@ -4,11 +4,10 @@
 
 I am a **Full Stack and AI Engineer** based in Kathmandu, Nepal. My work spans the complete development lifecycle, from user interfaces and backend architecture to retrieval-augmented generation and LLM integration, with a focus on reliable, maintainable software.
 
-- 💼 Currently at **HRN Group**
 - 🎓 BIT (Honours) student at Phoenix College of Management
 - 🤖 Working with RAG pipelines, embeddings and LLM integration
 - 🏆 3rd place, intra-college hackathon (AI healthcare app)
-- 🤝 Open to freelance and contract work
+- 🤝 Open to freelance and full time work
 
 ## 🛠️ Skills
 
