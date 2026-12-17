@@ -46,7 +46,6 @@ I am a **Full Stack and AI Engineer** based in Kathmandu, Nepal. My work spans t
 | [Sahi Deal](https://github.com/madhavbanjade/Sahi-Deal) | Aggregator for offers and deals across Nepal | FastAPI, Next.js, PostgreSQL |
 | [Booking](https://github.com/madhavbanjade/Booking) | Booking website and admin dashboard for a construction company | Next.js, FastAPI, TypeScript |
 | [RAAG-AI](https://github.com/madhavbanjade/RAAG-AI) | Chat with your PDF, Word and Excel files, with vector search and re-ranking | NestJS, MongoDB, Qdrant, Groq, Jina |
-| [Fanout](https://github.com/madhavbanjade/fanout) | Real-time notification system that broadcasts one event to many subscribers | NestJS, Socket.IO, Redis, BullMQ, Prisma |
 
 ## 🤝 Let's connect
 
