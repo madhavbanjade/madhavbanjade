@@ -4,7 +4,7 @@
 
 ### Namaste 🙏 I build systems that scale.
 
-I am a Full Stack and AI Engineer based in Kathmandu, Nepal. My work spans the complete development lifecycle, from user interfaces and backend architecture to retrieval-augmented generation and LLM integration, with a focus on reliable, maintainable software..
+I am a Full Stack and AI Engineer based in Kathmandu, Nepal. My work spans the complete development lifecycle, from user interfaces and backend architecture to retrieval-augmented generation and LLM integration, with a focus on reliable, maintainable software.
 
 🎓 BIT (Honours) student at Phoenix College of Management<br>
 🤖 Working with RAG pipelines, embeddings and LLM integration<br>
